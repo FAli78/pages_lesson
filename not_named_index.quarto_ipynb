@@ -5,18 +5,18 @@
       "metadata": {},
       "source": [
         "---\n",
-        "title: \"Gapminder: Example Quarto Report\"\n",
+        "title: \"Another Test Report\"\n",
         "author: \"The GRAPH Courses\"\n",
         "format: html\n",
         "---\n",
         "\n",
         "This is a Quarto report with a table, a scatter plot, and a map using the Gapminder dataset, Plotly, and itables.\n",
         "\n",
-        "::: {.panel-tabset} \n",
+        "\n",
         "\n",
         "## Table"
       ],
-      "id": "59ae4e01"
+      "id": "a8b0ed74"
     },
     {
       "cell_type": "code",
@@ -31,7 +31,7 @@
         "# Display table\n",
         "show(gapminder.head())"
       ],
-      "id": "21f5c5dd",
+      "id": "1d6c5710",
       "execution_count": null,
       "outputs": []
     },
@@ -41,7 +41,7 @@
       "source": [
         "## Scatter Plot"
       ],
-      "id": "a814812c"
+      "id": "5fb09494"
     },
     {
       "cell_type": "code",
@@ -55,7 +55,7 @@
         "    title=\"GDP vs Life Expectancy (2007)\"\n",
         ")"
       ],
-      "id": "d007470b",
+      "id": "f46b2ea2",
       "execution_count": null,
       "outputs": []
     },
@@ -65,7 +65,7 @@
       "source": [
         "## Map"
       ],
-      "id": "c3290e86"
+      "id": "f1993564"
     },
     {
       "cell_type": "code",
@@ -79,7 +79,7 @@
         "    title=\"Life Expectancy (2007)\",\n",
         ")"
       ],
-      "id": "2d7879a5",
+      "id": "01bf521a",
       "execution_count": null,
       "outputs": []
     },
@@ -87,11 +87,9 @@
       "cell_type": "markdown",
       "metadata": {},
       "source": [
-        ":::\n",
-        "\n",
         "Sample quarto report from the GRAPH Courses python bootcamp (thegraphcourses.org/pbb)."
       ],
-      "id": "80ba5428"
+      "id": "d178620d"
     }
   ],
   "metadata": {
